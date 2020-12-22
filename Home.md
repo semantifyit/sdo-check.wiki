@@ -30,7 +30,7 @@ The GUI of this tool is roughly divided in 3 parts:
 2. Code Snippet input (yellow)
 3. Tree visualization of verification results (green)
 
-![General GUI of SDO-Check](images/SDO-Check-GUI-General.png)
+![General GUI of SDO-Check](https://github.com/semantifyit/sdo-check/wiki/images/SDO-Check-GUI-General.png)
 
 ## General working process
 
@@ -58,8 +58,8 @@ You have to load the dev-dependencies if you want to edit and rebuild the genera
 
 Further documentation about the general verification can be found here:
 
-* [Basic Verification](BasicVerification.md)
-* [Schema.org Verification](GeneralVerification.md)
+* [Basic Verification](https://github.com/semantifyit/sdo-check/wiki/BasicVerification)
+* [Schema.org Verification](https://github.com/semantifyit/sdo-check/wiki/GeneralVerification)
 
 #### Extractor
 
