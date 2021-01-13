@@ -22,7 +22,7 @@ Error Codes for the General Verification of schema.org annotations start with 3
 | 301 | Non-conform @context | Error | There is an error with the (not) used @context
 | 302 | Non-conform @type | Error | Used @type is non-conform to schema.org
 | 303 | Non-conform property | Error | Used property is non-conform to schema.org
-| 304 | Non-conform action property | Error | Used action property (input-/output-) is non-conform to schema.org
+| 304 | Non-conform action property | Error | Used action property (input-/output-) is non-conform to schema.org. The value must be a well-formatted string or a PropertyValueSpecification.
 | 305 | Non-conform domain | Error | Used property has a domain that is not allowed to use according to schema.org 
 | 306 | Non-conform range | Error | Used property has a range that is not allowed to use according to schema.org 
 | 307 | Unexpected string | Warning | Used property has a string as value, although it is not explicitly allowed by to schema.org 
